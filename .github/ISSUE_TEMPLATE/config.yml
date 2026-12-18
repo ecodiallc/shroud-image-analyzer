@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussions
+    url: https://github.com/ecodiallc/shroud-image-analyzer/discussions
+    about: Ask a question or share a tip with other users
